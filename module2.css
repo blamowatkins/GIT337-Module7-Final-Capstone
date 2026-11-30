@@ -1,0 +1,113 @@
+:root{
+    --color-text:#404040;
+    --color-surface:#fff;
+    --color-action:#8c1d40;
+    --color-accent:#ffc627;
+    --color-muted:#747474;
+    --color-border:#d0d0d0;
+    --space-3:1rem;
+    --radius-card:.5rem;
+    --measure:68ch;
+}
+*,*::before,*::after{
+    box-sizing:border-box;
+}
+body{
+    margin:0;
+    color:var(--color-text);
+    background:var(--color-surface);
+    font-family:Arial,sans-serif;
+    line-height:1.6;
+}
+.story-header{
+    padding:clamp(2rem,6vw,5rem);
+    background:var(--color-action);
+    color:#fff;
+}
+.eyebrow{
+    color:var(--color-accent);
+    font-weight:700;
+}
+.lede{
+    max-width:var(--measure);
+    font-size:1.25rem;
+}
+main{
+    max-width:72rem;
+    margin:auto;
+    padding:var(--space-3);
+}
+section{
+    padding-block:2rem;
+    border-bottom:1px solid var(--color-border);
+}
+.story-grid{
+    display:grid;gap:var(--space-3);
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));
+}
+figure{
+    margin:0;padding:var(--space-3);
+    border:1px solid var(--color-border);
+    border-radius:var(--radius-card);
+}
+img,.story-graphic{
+    display:block;
+    max-width:100%;
+    height:auto;
+}
+figcaption,.source-note{
+    margin-top:.75rem;
+    color:var(--color-muted);
+}
+.table-region{
+    overflow-x:auto;
+}
+table{
+    width:100%;
+    min-width:46rem;
+    border-collapse:collapse;
+}
+caption{
+    text-align:left;
+    font-weight:700;
+    padding:.75rem 0;
+}
+th,td{
+    padding:.75rem;
+    border:1px solid var(--color-border);
+    text-align:left;
+}
+thead{
+    background:#f1f1f1;
+}
+.table-region:focus-visible{
+    outline:.2rem solid var(--color-accent);
+    outline-offset:.2rem;
+}
+.graphic-surface{
+    fill:#f1f1f1;
+}
+.graphic-primary{
+    fill:var(--color-action);
+}
+.graphic-accent{
+    fill:var(--color-accent);
+}
+.graphic-line{
+    stroke:var(--color-muted);
+    stroke-width:8;
+}
+
+
+thead th:not(:first-child) {
+  text-align: right;
+}
+
+tbody td {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
