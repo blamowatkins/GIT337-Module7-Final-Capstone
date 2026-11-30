@@ -1,0 +1,197 @@
+:root {
+  --brand: #8c1d40;
+  --accent: #ffc627;
+  --ink: #191919;
+  --paper: #fff;
+  --surface: #f1f1f1;
+  --max: 70rem;
+  --space: 1rem;
+
+  /* Keep the focused skip link above the header. */
+  --layer-skip: 1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.5 Arial, sans-serif;
+}
+
+a {
+  color: var(--brand);
+  text-underline-offset: .2em;
+}
+
+/* The skip link becomes visible when it receives focus. */
+.skip-link {
+  position: absolute;
+  left: .5rem;
+  top: -6rem;
+  z-index: var(--layer-skip);
+  background: var(--paper);
+  color: var(--ink);
+  padding: .75rem;
+}
+
+.skip-link:focus {
+  top: .5rem;
+}
+
+.site-header {
+  background: var(--brand);
+  color: var(--paper);
+  padding: var(--space);
+}
+
+.brand {
+  color: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* Preserve the HTML hidden attribute. */
+[hidden] {
+  display: none !important;
+}
+
+.menu-button {
+  margin-top: .75rem;
+  min-height: 2.75rem;
+  min-width: 6rem;
+  padding: .6rem 1rem;
+  border: 2px solid var(--accent);
+  border-radius: .25rem;
+  background: var(--accent);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Start with a vertical list that works without JavaScript. */
+.nav-list {
+  list-style: none;
+  margin: .75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: .5rem;
+}
+
+.nav-list a {
+  display: block;
+  min-height: 2.75rem;
+  padding: .75rem;
+  border-radius: .25rem;
+  color: var(--paper);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+/* Current page: persistent background, weight, and underline. */
+.nav-list a[aria-current="page"] {
+  background: var(--paper);
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Hover: pointer feedback. */
+.nav-list a:hover {
+  background: var(--accent);
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.brand:hover {
+  color: var(--accent);
+}
+
+.menu-button:hover {
+  background: var(--paper);
+}
+
+/* Keyboard focus remains visible on light backgrounds. */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+
+/* Gold focus outlines contrast with the maroon header. */
+.site-header a:focus-visible,
+.site-header button:focus-visible {
+  outline-color: var(--accent);
+}
+
+/* Active: feedback while pressing a control. */
+.nav-list a:active,
+.menu-button:active {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.brand:active {
+  color: var(--paper);
+  text-decoration-thickness: .2em;
+}
+
+/* Only enhanced navigation can be collapsed. */
+.js .nav-list[data-open="false"] {
+  display: none;
+}
+
+main,
+footer {
+  width: min(100% - 2rem, var(--max));
+  margin-inline: auto;
+}
+
+main {
+  min-height: 55vh;
+  padding-block: 2rem;
+}
+
+main section + section {
+  margin-top: 2rem;
+}
+
+h1,
+h2,
+p,
+li {
+  overflow-wrap: anywhere;
+}
+
+footer {
+  padding-block: 1rem;
+  border-top: 1px solid var(--brand);
+}
+
+/* All three page headers fit by 902px.
+   57rem provides a little extra room above that measured limit. */
+@media (min-width: 57rem) {
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    flex: 0 0 auto;
+  }
+
+  .nav-list,
+  .js .nav-list[data-open] {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+}
