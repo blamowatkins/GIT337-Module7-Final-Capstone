@@ -55,60 +55,58 @@
         </p>
 
         <div class="field">
-          <label for="service-area">Service area (required)</label>
-          <select id="service-area" name="service_area" required>
-            <option value="" selected disabled>Choose your service area</option>
-            <option value="baltimore_city">Baltimore City</option>
-            <option value="baltimore_county">Baltimore County</option>
-            <option value="montgomery">Montgomery County</option>
-            <option value="prince_georges">Prince George's County</option>
+          <label for="age-group">Player age group (required)</label>
+          <select id="age-group" name="age_group" required>
+            <option value="" selected disabled>Choose age group</option>
+            <option value="u8-u10">U8–U10</option>
+            <option value="u11-u12">U11–U12</option>
+            <option value="u13-u15">U13–U15</option>
           </select>
         </div>
         <fieldset class="service-options">
-          <legend>Detailing service (required)</legend>
+          <legend>Training program (required)</legend>
 
           <label class="choice">
-            <input type="radio" name="service_package" value="interior" required>
-            Interior Detail
+            <input type="radio" name="training_program" value="fundamentals" required>
+            Fundamentals (U8–U10)
           </label>
 
           <label class="choice">
-            <input type="radio" name="service_package" value="exterior">
-            Exterior Detail
+            <input type="radio" name="training_program" value="skill-development">
+            Skill Development (U11–U12)
           </label>
 
           <label class="choice">
-            <input type="radio" name="service_package" value="full">
-            Full Detail
+            <input type="radio" name="training_program" value="advanced">
+            Advanced Training (U13–U15)
           </label>
         </fieldset>
       </fieldset>
 
       <div class="field">
-        <label for="vehicle-type">Vehicle type (required)</label>
-        <select id="vehicle-type" name="vehicle_type" required>
-          <option value="" selected disabled>Choose vehicle type</option>
-          <option value="car">Car</option>
-          <option value="suv">SUV</option>
-          <option value="van">Van</option>
-          <option value="truck">Truck</option>
+        <label for="experience-level">Player experience (required)</label>
+        <select id="experience-level" name="experience_level" required>
+          <option value="" selected disabled>Choose experience level</option>
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
         </select>
       </div>
 
       <div class="field">
         <label for="preferred-date">
-          Preferred appointment date (required)
+          Preferred training date (required)
         </label>
         <input id="preferred-date" name="preferred_date" type="date" required>
         <p class="help">
-          Choose your preferred date. Appointment
-          availability is subject to confirmation.
+          Choose your preferred soccer training date.
+          Training availability is subject to confirmation.
         </p>
       </div>
 
       <div class="field">
         <label for="preferred-time">
-          Preferred appointment time (optional)
+          Preferred training time (optional)
         </label>
 
         <input id="preferred-time" name="preferred_time" type="time" min="08:00" max="20:00">

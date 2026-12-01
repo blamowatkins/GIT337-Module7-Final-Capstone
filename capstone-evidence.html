@@ -37,11 +37,19 @@
                 <dd>Home, About, Training, and Registration</dd>
 
                 <dt>Repository</dt>
-                <dd>[URL]</dd>
+                <dd>
+                    <a href="https://github.com/blamowatkins/GIT337-Module7-Final-Capstone">
+                        GitHub Repository
+                    </a>
+                </dd>
                 <dt>Published site</dt>
-                <dd>[URL]</dd>
+                <dd>
+                    <a href="https://blamowatkins.github.io/GIT337-Module7-Final-Capstone/">
+                        Youth Soccer Training and Development
+                    </a>
+                </dd>
                 <dt>Code defense</dt>
-                <dd>[URL or live-defense statement]</dd>
+                <dd>Code defense pending for the final capstone submission.</dd>
             </dl>
         </section>
         <section>
@@ -162,13 +170,30 @@
         <section>
             <h2>3. Focused Release Check</h2>
             <ul>
-                <li>HTML and CSS validation: [result]</li>
-                <li>Published links and assets: [result]</li>
-                <li>320 CSS pixels and 200% zoom: [result]</li>
-                <li>Keyboard and visible focus: [result]</li>
-                <li>Form labels, constraints, errors, and recovery: [result]</li>
-                <li>Reduced motion and JavaScript unavailable: [result]</li>
-                <li>Two current browsers: [result]</li>
+                <li>
+                    HTML and CSS validation: All four main HTML pages
+                    passed with no errors or warnings. Three CSS files
+                    passed with no errors. Module4.css reported three
+                    errors and four warnings. The flagged CSS Shapes
+                    properties, shape-outside and shape-margin, are
+                    documented as valid by MDN. Browser verification
+                    of the shapes is still required.
+                </li>
+                <li>Published links and assets: All four published pages, navigation links, external source links,
+                    illustrations, and SVG assets were tested and worked correctly.</li>
+                <li>320 CSS pixels and 200% zoom: All four pages were reviewed in Chrome. Text and form controls
+                    remained readable. The training table required horizontal scrolling.</li>
+                <li>Keyboard and visible focus: The About page navigation and Training page table displayed visible gold
+                    focus outlines. The table scrolled horizontally using the arrow keys at 320px.</li>
+                <li>Form labels, constraints, errors, and recovery: Required-field validation worked. Empty fields
+                    displayed red borders and browser error messages. After correcting the email field, focus moved to
+                    the next incomplete required field. Auto detailing fields still need adaptation for the final
+                    capstone.</li>
+                <li>Reduced motion and JavaScript unavailable: The mobile menu opened and closed without noticeable
+                    animation. With JavaScript disabled at 320px, navigation links remained visible and the homepage
+                    content remained readable.</li>
+                <li>Two current browsers: All four main pages were opened in Google Chrome and Microsoft Edge. Page
+                    content and styling displayed correctly in both browsers.</li>
             </ul>
         </section>
         <section>
@@ -184,25 +209,80 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>[What happened and under which condition]</td>
-                        <td>[Affected content, task, or user]</td>
-                        <td>[What changed]</td>
-                        <td>[Repeated condition and observed result]</td>
+                        <td>The About page was missing the primary navigation.</td>
+                        <td>Users could not easily navigate to other pages.</td>
+                        <td>Added the shared navigation, stylesheet, and JavaScript.</td>
+                        <td>Retested at 375px locally and on the published desktop page. Navigation displayed correctly.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>The training table requires horizontal scrolling at narrow screen widths.</td>
+                        <td>Mobile users cannot see all columns at once.</td>
+                        <td>Retained the existing keyboard-accessible scrolling container.</td>
+                        <td>Retested at 320px in Chrome. The table displayed a visible gold focus outline and scrolled
+                            horizontally using the arrow keys.</td>
+                    </tr>
+
+                    <tr>
+                        <td>The registration form still contains auto detailing fields.</td>
+                        <td>Parents may be confused when completing soccer registration.</td>
+                        <td>Remaining fields will be adapted for the final capstone.</td>
+                        <td>Confirmed during the published mobile review at 375px.</td>
                     </tr>
                 </tbody>
             </table>
-            <p>Add two more rows.</p>
+
         </section>
         <section>
             <h2>5. Screenshots</h2>
-            <p>[Insert two or three labeled screenshots. Connect each screenshot to a requirement, test, or repair.]</p>
+            <figure>
+                <img src="evidence/01-about-navigation-repair.png" alt="About page displaying the repaired navigation"
+                    width="800">
+                <figcaption>
+                    Screenshot 1: About page navigation repair.
+                    The shared navigation is now visible.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="evidence/02-training-keyboard.png"
+                    alt="Training table with visible keyboard focus at 320 pixels" width="800">
+                <figcaption>
+                    Screenshot 2: Keyboard focus and horizontal
+                    table scrolling tested at 320 CSS pixels.
+                </figcaption>
+            </figure>
         </section>
         <section>
             <h2>6. Sources, Assets, and AI</h2>
-            <p><strong>MDN/official sources:</strong> [Concise list with links]</p>
-            <p><strong>Assets and licenses:</strong> [Asset, creator, source, license/permission, and modification]</p>
-            <p><strong>AI disclosure:</strong> [State “No generative AI was used,” or document the tool, purpose,
-                meaningful assistance, verification, and final decision.]</p>
+            <p>
+                <strong>MDN/official sources:</strong>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/shape-outside">CSS shape-outside</a>,
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/shape-margin">CSS shape-margin</a>,
+                <a href="https://validator.w3.org/nu/">Nu HTML Checker</a>,
+                <a href="https://jigsaw.w3.org/css-validator/">W3C CSS Validator</a>.
+            </p>
+            <p>
+                <strong>Assets and licenses:</strong>
+                The community soccer illustration was created for
+                this project with ChatGPT assistance. The evidence
+                screenshots were captured during my own website testing.
+                Additional asset credits are documented on the
+                <a href="credits.html">Credits page</a>.
+            </p>
+            <p>
+                <strong>AI disclosure:</strong>
+                I used OpenAI ChatGPT to identify possible
+                integration gaps, suggest debugging hypotheses,
+                recommend code changes, and provide testing
+                and documentation guidance. I reviewed and
+                implemented the changes in VS Code and performed
+                my own tests using Chrome, Microsoft Edge,
+                and W3C validators. I documented my observed
+                results and made the final integration decisions
+                based on the assignment requirements.
+            </p>
         </section>
     </main>
 </body>
