@@ -4,110 +4,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare three youth soccer training groups for ages U8–U15 and try a triangle passing drill.">
   <title>Training | Youth Soccer Training and Development</title>
-  <link rel="stylesheet" href="module2.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="story-header">
-    <p class="eyebrow">Player Development</p>
+  <header class="site-header">
+    <a class="brand" href="index.html">Youth Soccer Training and Development</a>
 
-    <h1>Youth Soccer Training Programs</h1>
+    <nav aria-label="Primary navigation">
+      <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>
+        Menu
+      </button>
 
-    <p class="lede">
-      Our youth soccer training programs help players
-      ages U8–U15 develop technical skills, confidence,
-      teamwork, and game awareness. Each training level
-      focuses on age-appropriate activities that encourage
-      continuous improvement, sportsmanship, and a
-      lifelong passion for soccer.
-    </p>
+      <ul class="nav-list" id="primary-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="training.html" aria-current="page">Training</a></li>
+        <li><a href="register.html">Registration</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
+    <header class="page-intro">
+      <h1>Training programs</h1>
+      <p class="lede">
+        Compare groups by age and training focus. Each program uses age-appropriate drills
+        and small-sided games to develop skills and confidence.
+      </p>
+    </header>
 
-
-    <section id="story-frame">
-      <h2>Player Development Philosophy</h2>
-
-      <h3>Our Training Approach</h3>
-      <p>
-        Our approach focuses on developing confident,
-        disciplined, and technically skilled soccer players.
-        Training activities encourage teamwork, creativity,
-        decision-making, and respect for others.
+    <section id="data-table" aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">Compare age groups</h2>
+      <p class="help" id="table-help">
+        On narrow screens, swipe the table or focus it and use the left and right arrow keys.
       </p>
 
-      <h3>Training Methods</h3>
-      <p>
-        Players develop their abilities through dribbling
-        exercises, passing drills, shooting practice,
-        small-sided games, and age-appropriate tactical
-        activities. Training progresses from basic soccer
-        fundamentals to advanced player development.
-      </p>
-    </section>
-
-
-
-    <section id="figures">
-      <h2>Soccer Training Activities</h2>
-
-      <div class="program-grid">
-
-        <article class="program-card">
-          <h3>Dribbling and Ball Control</h3>
-          <p>
-            Players practice moving with the ball,
-            changing direction, and maintaining control
-            while using both feet.
-          </p>
-        </article>
-
-        <article class="program-card">
-          <h3>Passing and Teamwork</h3>
-          <p>
-            Players develop passing accuracy,
-            communication, movement, and cooperation
-            through partner and group exercises.
-          </p>
-        </article>
-
-        <article class="program-card">
-          <h3>Shooting and Finishing</h3>
-          <p>
-            Players practice shooting technique,
-            accuracy, positioning, and confidence
-            in front of goal.
-          </p>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="data-table">
-      <h2>Soccer Training Programs</h2>
-
-      <div class="table-region" role="region" aria-label="Youth soccer training program comparison" tabindex="0">
-
+      <div class="table-region" role="region" aria-labelledby="comparison-heading" aria-describedby="table-help"
+        tabindex="0">
         <table>
-
           <caption>
             Youth soccer training programs for ages U8–U15
           </caption>
-
           <thead>
-
             <tr>
               <th scope="col">Age group</th>
               <th scope="col">Program</th>
               <th scope="col">Training focus</th>
             </tr>
-
           </thead>
-
-
           <tbody>
             <tr>
               <th scope="row">U8–U10</th>
@@ -125,77 +75,72 @@
               <td>Tactics, positioning and team communication</td>
             </tr>
           </tbody>
-
-
         </table>
       </div>
 
-
-      <p class="source-note">
-        Note: These training programs are proposed examples
-        created for the Youth Soccer Training and Development
-        student website. They illustrate age-appropriate
-        training activities for players ages U8–U15.
-        Actual training needs may vary by player.
-      </p>
-
-
+      <p>These are sample programs. Start with your player’s age group and consider what they want to practice.</p>
+      <p><a class="button" href="register.html">Try registration</a></p>
     </section>
 
     <section id="vector-story">
-      <h2>Soccer Passing Drill</h2>
-
-      <svg class="story-graphic" viewBox="0 0 800 400" role="img" aria-labelledby="graphic-title"
-        aria-describedby="graphic-desc">
-
-        <title id="graphic-title">Triangle passing drill</title>
-
-        <desc id="graphic-desc">
-          Three players form a triangle and practice
-          passing the ball from Player A to Player B,
-          then Player C, and back to Player A.
-        </desc>
-
-        <rect width="800" height="400" fill="#176b36" />
-
-        <rect x="25" y="25" width="750" height="350" fill="none" stroke="white" stroke-width="3" />
-
-        <defs>
-          <marker id="pass-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-            <path d="M0 0 L8 4 L0 8 Z" fill="white" />
-          </marker>
-        </defs>
-
-        <g stroke="white" stroke-width="4" stroke-dasharray="10 8" marker-end="url(#pass-arrow)">
-          <line x1="185" y1="275" x2="365" y2="125" />
-          <line x1="435" y1="125" x2="615" y2="275" />
-          <line x1="610" y1="300" x2="195" y2="300" />
-        </g>
-
-        <g fill="#ffcc33" stroke="#17251b" stroke-width="3">
-          <circle cx="150" cy="300" r="30" />
-          <circle cx="400" cy="100" r="30" />
-          <circle cx="650" cy="300" r="30" />
-        </g>
-
-        <g fill="#17251b" font-size="24" font-weight="bold" text-anchor="middle">
-          <text x="150" y="308">A</text>
-          <text x="400" y="108">B</text>
-          <text x="650" y="308">C</text>
-        </g>
-
-      </svg>
-
-      <p class="source-note">
-        Players form a triangle and pass the ball
-        from A to B, B to C, and C back to A.
-        This drill develops passing accuracy,
-        communication, and ball control.
+      <h2>Practice a triangle passing drill</h2>
+      <p>
+        Use three markers and one ball. Have each player call the next player’s name
+        before passing. After a few clean rounds, reverse direction and try the other foot.
       </p>
+      <figure class="feature-figure">
+        <svg class="story-graphic" viewBox="0 0 800 400" role="img" aria-labelledby="graphic-title"
+          aria-describedby="graphic-desc">
+
+          <title id="graphic-title">Triangle passing drill</title>
+
+          <desc id="graphic-desc">
+            Three players form a triangle and practice
+            passing the ball from Player A to Player B,
+            then Player C, and back to Player A.
+          </desc>
+
+          <rect width="800" height="400" fill="#176b36" />
+
+          <rect x="25" y="25" width="750" height="350" fill="none" stroke="white" stroke-width="3" />
+
+          <defs>
+            <marker id="pass-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0 0 L8 4 L0 8 Z" fill="white" />
+            </marker>
+          </defs>
+
+          <g stroke="white" stroke-width="4" stroke-dasharray="10 8" marker-end="url(#pass-arrow)">
+            <line x1="185" y1="275" x2="365" y2="125" />
+            <line x1="435" y1="125" x2="615" y2="275" />
+            <line x1="610" y1="300" x2="195" y2="300" />
+          </g>
+
+          <g fill="#ffcc33" stroke="#17251b" stroke-width="3">
+            <circle cx="150" cy="300" r="30" />
+            <circle cx="400" cy="100" r="30" />
+            <circle cx="650" cy="300" r="30" />
+          </g>
+
+          <g fill="#17251b" font-size="24" font-weight="bold" text-anchor="middle">
+            <text x="150" y="308">A</text>
+            <text x="400" y="108">B</text>
+            <text x="650" y="308">C</text>
+          </g>
+
+        </svg>
+        <figcaption>
+          Three players pass clockwise from A to B, B to C, and C back to A.
+          The dashed arrows show the path of the ball.
+        </figcaption>
+      </figure>
     </section>
-
-
   </main>
+
+  <footer>
+    <p>&copy; 2026 Youth Soccer Training and Development.</p>
+    <p>Student website prototype. Registration is for demonstration only.</p>
+  </footer>
 </body>
 
 </html>
