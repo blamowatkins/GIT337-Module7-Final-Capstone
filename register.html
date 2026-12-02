@@ -3,264 +3,80 @@
 
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try a sample youth soccer registration and choose a training program for ages U8–U15.">
   <title>Registration | Youth Soccer Training and Development</title>
-  <link rel="stylesheet" href="module3.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="page-header">
-    <p class="eyebrow">Youth Soccer | Player Registration</p>
+  <header class="site-header">
+    <a class="brand" href="index.html">Youth Soccer Training and Development</a>
 
-    <h1>Youth Soccer Registration</h1>
+    <nav aria-label="Primary navigation">
+      <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>
+        Menu
+      </button>
 
-    <p class="lede">
-      Complete this sample registration form for youth
-      soccer players ages U8–U15. Choose an appropriate
-      training program based on the player's age and
-      skill level. This is a classroom prototype.
-      Enter fictional information only. No actual
-      registration will be processed.
-    </p>
+      <ul class="nav-list" id="primary-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="register.html" aria-current="page">Registration</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <section id="expectations">
-      <h2>F1 · Purpose and Expectations</h2>
-      <p>Fields labeled (required) must be completed. All other fields are optional. Use fictional information only. Do
-        not enter real names, addresses, payment details, or sensitive information. This form is a classroom prototype
-        and does not book an actual appointment or send requests to a business.</p>
-    </section>
-    <form method="get">
+  <main id="main" tabindex="-1">
+    <h1>Sample soccer registration</h1>
+    <p>Choose a training program for a sample player ages U8–U15. This classroom demo uses fictional information only.</p>
+    <p><a href="training.html#data-table">Compare age groups and training programs</a> before making your choice.</p>
+
+    <form class="demo-form" action="register.html#registration-complete" method="get">
       <fieldset>
-        <legend>Parent/Guardian Information</legend>
-        <p class="help">
-          Enter a fictional parent or guardian email address
-          for this sample registration.
-          Do not enter real personal information.
-        </p>
+        <legend>Training program (required)</legend>
 
-        <div class="field">
-          <label for="email">Parent/guardian email address (required)</label>
-          <input id="email" name="contact_email" type="email" autocomplete="email" required>
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend>Player Registration Choices</legend>
-        <p class="help">
-          Choose the player's age group and training program.
-          Fields marked (required) must be completed.
-          Optional fields may be skipped.
-        </p>
-
-        <div class="field">
-          <label for="age-group">Player age group (required)</label>
-          <select id="age-group" name="age_group" required>
-            <option value="" selected disabled>Choose age group</option>
-            <option value="u8-u10">U8–U10</option>
-            <option value="u11-u12">U11–U12</option>
-            <option value="u13-u15">U13–U15</option>
-          </select>
-        </div>
-        <fieldset class="service-options">
-          <legend>Training program (required)</legend>
-
-          <label class="choice">
-            <input type="radio" name="training_program" value="fundamentals" required>
-            Fundamentals (U8–U10)
-          </label>
-
-          <label class="choice">
-            <input type="radio" name="training_program" value="skill-development">
-            Skill Development (U11–U12)
-          </label>
-
-          <label class="choice">
-            <input type="radio" name="training_program" value="advanced">
-            Advanced Training (U13–U15)
-          </label>
-        </fieldset>
-      </fieldset>
-
-      <div class="field">
-        <label for="experience-level">Player experience (required)</label>
-        <select id="experience-level" name="experience_level" required>
-          <option value="" selected disabled>Choose experience level</option>
-          <option value="beginner">Beginner</option>
-          <option value="intermediate">Intermediate</option>
-          <option value="advanced">Advanced</option>
-        </select>
-      </div>
-
-      <div class="field">
-        <label for="preferred-date">
-          Preferred training date (required)
-        </label>
-        <input id="preferred-date" name="preferred_date" type="date" required>
-        <p class="help">
-          Choose your preferred soccer training date.
-          Training availability is subject to confirmation.
-        </p>
-      </div>
-
-      <div class="field">
-        <label for="preferred-time">
-          Preferred training time (optional)
+        <label class="choice" for="fundamentals">
+          <input id="fundamentals" type="radio" name="training_program" value="fundamentals" required>
+          Fundamentals (U8–U10)
         </label>
 
-        <input id="preferred-time" name="preferred_time" type="time" min="08:00" max="20:00">
-
-        <p class="help">
-          Choose a preferred time between 8:00 AM
-          and 8:00 PM. Final availability
-          will be confirmed later.
-        </p>
-      </div>
-
-      <div class="field">
-        <label for="vehicle-condition">
-          Vehicle condition (optional)
+        <label class="choice" for="skill-development">
+          <input id="skill-development" type="radio" name="training_program" value="skill-development" required>
+          Skill Development (U11–U12)
         </label>
 
-        <select id="vehicle-condition" name="vehicle_condition">
-          <option value="">Choose vehicle condition</option>
-          <option value="light">Light cleaning</option>
-          <option value="moderate">Moderate cleaning</option>
-          <option value="heavy">Heavy cleaning</option>
-        </select>
-
-        <p class="help">
-          Select the condition that best describes
-          your vehicle's cleaning needs.
-        </p>
-      </div>
-
-      <fieldset class="service-options">
-        <legend>Optional detailing add-ons</legend>
-
-        <p class="help">
-          Select any additional services you would like.
-          You may select both or leave both unchecked.
-        </p>
-
-        <label class="choice">
-          <input type="checkbox" name="add_clay_bar" value="yes">
-          Clay Bar Treatment
-        </label>
-
-        <label class="choice">
-          <input type="checkbox" name="add_pet_hair" value="yes">
-          Pet Hair Removal
+        <label class="choice" for="advanced-training">
+          <input id="advanced-training" type="radio" name="training_program" value="advanced" required>
+          Advanced Training (U13–U15)
         </label>
       </fieldset>
 
       <div class="field">
-        <label for="parking-type">
-          Parking location type (optional)
-        </label>
-
-        <select id="parking-type" name="parking_type">
-          <option value="">Choose parking location</option>
-          <option value="driveway">Driveway</option>
-          <option value="parking_lot">Parking Lot</option>
-          <option value="other">Other / Unsure</option>
-        </select>
-
-        <p class="help">
-          Select where the vehicle will be parked.
-          Do not provide a street address.
-        </p>
+        <label for="email">Sample parent or guardian email (required)</label>
+        <p class="help" id="email-help">Use a fictional address such as parent@example.com. Include an @ symbol and a domain.</p>
+        <!-- Leave the email unnamed so the GET request carries only the selected program. -->
+        <input id="email" type="email" aria-describedby="email-help" autocomplete="off" spellcheck="false" required>
       </div>
 
-      <div class="field">
-        <label for="special-instructions">
-          Special cleaning instructions (optional)
-        </label>
-
-        <p class="help" id="instructions-help">
-          Describe any additional cleaning needs.
-          Maximum 240 characters.
-          Do not include personal or sensitive information.
-        </p>
-
-        <textarea id="special-instructions" name="special_instructions" aria-describedby="instructions-help"
-          maxlength="240" rows="4"></textarea>
-      </div>
-      <button type="submit">Test fictional detailing request</button>
+      <button class="button" type="submit">Complete sample registration</button>
     </form>
-    <section id="states">
-      <h2>F5 · State and Recovery Specimen</h2>
-      <p>
-        This section demonstrates the form's default,
-        focus, required, valid, invalid, disabled,
-        and server-returned error states. Required
-        fields must be completed before submission.
-        Errors identify the affected field and explain
-        how to correct the problem. Optional fields
-        remain neutral when left empty.
-      </p>
 
-      <h3>Form State Guide</h3>
-
-      <ul>
-        <li>
-          <strong>Default:</strong>
-          Fields display neutral borders before interaction.
-        </li>
-        <li>
-          <strong>Focus:</strong>
-          Keyboard focus uses a visible gold outline.
-        </li>
-        <li>
-          <strong>Required:</strong>
-          Required fields must be completed before submission.
-        </li>
-        <li>
-          <strong>Valid:</strong>
-          Valid entries can display a green border.
-        </li>
-        <li>
-          <strong>Invalid:</strong>
-          Invalid entries can display a red border and
-          must provide helpful correction instructions.
-        </li>
-        <li>
-          <strong>Disabled:</strong>
-          Disabled controls cannot be activated.
-        </li>
-        <li>
-          <strong>Server-returned error:</strong>
-          The fictional example below identifies an email
-          problem and explains how to correct it.
-        </li>
-      </ul>
-
-      <h3>Static Server-Returned Error Example</h3>
-      <p>
-        This is a fictional example showing how a
-        server error would be presented to a customer.
-        No information is sent to a real server.
-      </p>
-      <div class="error-summary">
-        <h3>There is a problem with the fictional submission</h3>
-        <p><a href="#error-example">Email address needs attention</a></p>
-      </div>
-      <div class="field field-error">
-        <label for="error-example">Email address</label>
-        <input id="error-example" type="email" value="alex.example" aria-invalid="true"
-          aria-describedby="error-message">
-        <p id="error-message"><strong>Error:</strong> Enter a valid emailaddress, such as name@example.com. Include the
-          @ symbol and a domain</p>
-      </div>
-      <button type="button" disabled>Disabled example</button>
-    </section>
-    <section id="documentation">
-      <h2>F2 and F6 · Planning and Evidence</h2>
-      <p>Link your field inventory, state matrix, fictional test-data list, completed test record, and AI disclosure.
-      </p>
+    <section class="demo-result" id="registration-complete" tabindex="-1" aria-labelledby="completion-title">
+      <h2 id="completion-title">Sample registration complete</h2>
+      <p>The form accepted your sample entries. This completes the classroom exercise.</p>
+      <p><a href="register.html#main">Try another sample registration</a></p>
     </section>
   </main>
+
+  <footer>
+    <p>&copy; 2026 Youth Soccer Training and Development.</p>
+    <p>Student website prototype. Registration is for demonstration only.</p>
+  </footer>
+
 </body>
 
 </html>
