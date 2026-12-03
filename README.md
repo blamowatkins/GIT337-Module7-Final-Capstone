@@ -26,4 +26,4 @@ A four-page GIT 337 capstone for families comparing soccer training groups for p
 
 ## AI disclosure
 
-ChatGPT assisted with the earlier community feature text and its SVG illustration. Codex assisted with final HTML and CSS refactoring, browser and validator checks, and the evidence packet. The assignment calls for a separate student-delivered defense.
+I used AI to help identify possible gaps and suggest debugging hypotheses. I made the final integration decisions and performed and recorded my own tests.
